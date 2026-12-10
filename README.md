@@ -24,7 +24,7 @@
 
 - 🔴 Working as a **Zoho Developer**
 - 🔗 Working on multiple integrations: **Zoho Catalyst** (Functions, Slate) ↔ **Zoho CRM**, custom portals, and REST APIs with OAuth
-- 🤖 Connecting **Claude AI** with Zoho CRM through **MCP** to automate lead handling
+- 🤖 Connecting **Claude AI** to Your Business Tools Through **MCP** for Seamless, Intelligent Automation
 - 🎓 Computer Science graduate, Chandigarh University (2022-2025)
 - 💬 Ask me about **Zoho Catalyst, Zoho CRM, React.js, Node.js, Python, SQL, REST APIs, MCP**
 - 📫 Reach me at **sauryapratap9430@gmail.com**
