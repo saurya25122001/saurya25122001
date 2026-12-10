@@ -76,8 +76,6 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saurya25122001&theme=tokyonight" alt="Profile details" height="170" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saurya25122001&theme=tokyonight" alt="Top languages" height="170" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=saurya25122001&bg_color=0f172a&color=E42527&line=E42527&point=ffffff&area=true&hide_border=true" alt="Activity graph" width="95%" />
-
 <br/>
 
 <img src="https://streak-stats.demolab.com/?user=saurya25122001&theme=tokyonight&hide_border=true&background=0f172a&ring=E42527&fire=E42527&currStreakLabel=E42527" alt="GitHub streak" />
