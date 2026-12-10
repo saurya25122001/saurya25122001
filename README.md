@@ -23,8 +23,8 @@
 <td>
 
 - 🔴 Working as a **Zoho Developer**
-- ⚡ Building apps on **Zoho Catalyst** (Functions, Slate) with **Zoho CRM** integrations
-- 🤖 Exploring **MCP + Claude AI** to automate CRM workflows
+- 🔗 Working on multiple integrations: **Zoho Catalyst** (Functions, Slate) ↔ **Zoho CRM**, custom portals, and REST APIs with OAuth
+- 🤖 Connecting **Claude AI** with Zoho CRM through **MCP** to automate lead handling
 - 🎓 Computer Science graduate, Chandigarh University (2022-2025)
 - 💬 Ask me about **Zoho Catalyst, Zoho CRM, React.js, Node.js, Python, SQL, REST APIs, MCP**
 - 📫 Reach me at **sauryapratap9430@gmail.com**
@@ -73,8 +73,10 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=saurya25122001&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=E42527&icon_color=E42527" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saurya25122001&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=E42527" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saurya25122001&theme=tokyonight" alt="Profile details" height="170" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saurya25122001&theme=tokyonight" alt="Top languages" height="170" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=saurya25122001&bg_color=0f172a&color=E42527&line=E42527&point=ffffff&area=true&hide_border=true" alt="Activity graph" width="95%" />
 
 <br/>
 
