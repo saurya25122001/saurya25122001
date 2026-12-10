@@ -1,29 +1,39 @@
 <!-- HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E42527,100:0f172a&height=220&section=header&text=Saurya%20Pratap&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Zoho%20Developer%20%7C%20Web%20Developer&descSize=20&descAlignY=60&animation=fadeIn" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:E42527,50:7f1d1d,100:0f172a&height=240&section=header&text=Saurya%20Pratap&fontSize=64&fontColor=ffffff&fontAlignY=40&desc=Zoho%20Developer%20%E2%80%A2%20Web%20Developer%20%E2%80%A2%20AI%20Builder&descSize=20&descAlignY=62&animation=twinkling" alt="header" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=E42527&center=true&vCenter=true&width=600&lines=Zoho+Developer+%F0%9F%9A%80;Building+on+Zoho+Catalyst+%26+Zoho+CRM;Full-Stack+Web+Developer;React+%7C+Node.js+%7C+Java+%7C+Python" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=E42527&center=true&vCenter=true&width=750&height=50&lines=Hi+%F0%9F%91%8B+I'm+Saurya+Pratap;Zoho+Developer+%F0%9F%94%B4;Building+serverless+apps+on+Zoho+Catalyst+%E2%9A%A1;Zoho+CRM+%2B+MCP+%2B+Claude+AI+Automation+%F0%9F%A4%96;React+%7C+Node.js+%7C+Python+%7C+SQL" alt="Typing SVG" /></a>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=saurya25122001&label=Profile%20views&color=E42527&style=for-the-badge" alt="profile views" />
 <a href="mailto:sauryapratap9430@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 <a href="https://github.com/saurya25122001"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<img src="https://img.shields.io/badge/Open%20to-Work-22c55e?style=for-the-badge&logo=target&logoColor=white" alt="Open to work" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E42527,100:0f172a&height=3&section=header" width="100%" alt="divider" />
 
 ## 👨‍💻 About Me
 
-- 🌱 Currently working as a **Zoho Developer**
+<table>
+<tr>
+<td>
+
+- 🔴 Working as a **Zoho Developer**
 - ⚡ Building apps on **Zoho Catalyst** (Functions, Slate) with **Zoho CRM** integrations
+- 🤖 Exploring **MCP + Claude AI** to automate CRM workflows
 - 🎓 Computer Science graduate, Chandigarh University (2022-2025)
-- 💬 Ask me about **Zoho Catalyst, Zoho CRM, React.js, Node.js, Java, Python, SQL, REST APIs, MCP**
+- 💬 Ask me about **Zoho Catalyst, Zoho CRM, React.js, Node.js, Python, SQL, REST APIs, MCP**
 - 📫 Reach me at **sauryapratap9430@gmail.com**
 
----
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E42527,100:0f172a&height=3&section=header" width="100%" alt="divider" />
 
 ## 🔴 Zoho Stack
 
@@ -36,20 +46,28 @@
   <img src="https://img.shields.io/badge/ZCQL-1E293B?style=for-the-badge&logo=zoho&logoColor=white" alt="ZCQL" />
   <img src="https://img.shields.io/badge/OAuth%202.0-EB5424?style=for-the-badge&logo=auth0&logoColor=white" alt="OAuth 2.0" />
   <img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP" />
 </p>
 
----
+## 🤖 AI Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Claude%20AI-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude AI" />
+  <img src="https://img.shields.io/badge/Claude%20Code-1F1F1F?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="Prompt Engineering" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E42527,100:0f172a&height=3&section=header" width="100%" alt="divider" />
 
 ## 🛠️ Languages and Tools
 
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,py,js,html,css,react,nodejs,express,spring,mysql,mongodb,git,github,docker,postman,vscode&perline=8" alt="skills" />
+    <img src="https://skillicons.dev/icons?i=py,js,html,css,react,nodejs,express,mysql,mongodb,git,github,docker,postman,vscode&perline=7" alt="skills" />
   </a>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E42527,100:0f172a&height=3&section=header" width="100%" alt="divider" />
 
 ## 📊 GitHub Stats
 
@@ -64,10 +82,10 @@
 
 </div>
 
----
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:E42527&height=120&section=footer" alt="footer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=94A3B8&center=true&vCenter=true&width=600&lines=%22Build+fast.+Ship+clean.+Automate+everything.%22" alt="quote" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:7f1d1d,100:E42527&height=120&section=footer&animation=twinkling" alt="footer" />
 
 </div>
